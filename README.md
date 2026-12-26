@@ -14,14 +14,16 @@ compatibility.html      Device compatibility
 faq.html                FAQ (accordion + FAQPage structured data)
 contact.html            Contact (WhatsApp)
 blog.html               Blog index
-blog/                   Seven static, SEO-ready articles
+blog/                   Static, SEO-ready articles (Release 1: four guides)
 SEO-CONTENT-PLAN.md     Blog audit, keyword intent record and content plan
 privacy-policy.html     Privacy policy
+ibo-player-privacy-policy.html  IBO Player Pro privacy policy
 terms.html              Terms of service
 disclaimer.html         Disclaimer
 404.html                Not-found page (noindex, uses root-relative paths)
 robots.txt
 sitemap.xml
+vercel.json             Vercel redirect rules (one permanent 301 for a renamed blog URL)
 assets/
   css/style.css         Shared stylesheet (design tokens at the top)
   js/config.js          Editable configuration: prices and currency
@@ -79,7 +81,7 @@ Content that needs the owner's confirmation:
 - [ ] Decide whether "devices" means simultaneous connections, and say so explicitly on the pricing page and FAQ if it does.
 - [ ] **Blog claims and market fit**: confirm current business, regional availability and content-rights statements before publishing or deploying the US-focused guides. The current site shows EUR pricing and a UK WhatsApp number; the guides do not claim US-specific availability.
 - [ ] If you add analytics, cookies or a form backend, update the privacy policy (it currently says the site uses none).
-- [ ] Crawl/export the existing WordPress blog URLs and backlinks before migration. Add redirects only for genuinely equivalent replacements; otherwise return an appropriate 404/410. No redirect rules are configured in this static repository.
+- [ ] Crawl/export the existing WordPress blog URLs and backlinks before migration. Add redirects only for genuinely equivalent replacements; otherwise return an appropriate 404/410. One permanent 301 redirect is configured in `vercel.json`: `/blog/best-iptv-services-2026.html` → `/blog/best-iptv-services.html`. Retired blog articles without an equivalent replacement return 404.
 - [ ] Optionally add a 1200×630 social sharing image and `og:image` tags.
 
 Must remain unchanged during migration: all existing DNS records, including MX records, and external hosting or messaging services.

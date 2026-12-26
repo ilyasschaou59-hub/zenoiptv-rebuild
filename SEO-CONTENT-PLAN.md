@@ -1,101 +1,96 @@
-# ZenoIPTV Blog Audit and SEO Content Plan
+# ZenoIPTV Blog SEO Content Plan
 
-## Audit snapshot
+Last updated: 26 December 2026
 
-- Reviewed the tracked project files and blog-related references in the repository history before editing.
-- The project is a static HTML/CSS/vanilla JavaScript site. It has no framework, build step, CMS, or blog article template.
-- `blog.html` is the only blog page. It currently displays an empty state; there are no article files or article URLs in the working tree or the reviewed Git history. The `blog/post-slug.html` URL in its HTML comment is a placeholder, not a published URL.
-- Existing navigation/footer links point to `blog.html`. No links to individual old articles were found. The sitemap contains `blog.html` and no article URLs.
-- `robots.txt` allows crawling. There is no blog-specific block.
-- The public `www.zenoiptv.com` homepage and blog index are reachable. The public blog index is also empty, its sitemap has no article URLs, and `/blog/` returns 404. No legacy article URLs are evidenced in the local sitemap, the public sitemap, or the reviewed Git history. This does not rule out unlinked historical URLs or external backlinks.
-- The public host redirects apex (`zenoiptv.com`) URLs to `www.zenoiptv.com`. Before this task, existing page canonicals, Open Graph URLs, structured-data URLs, site configuration, and sitemap used the apex host. With approval, those URL metadata/config values are now normalized to `www`; visible non-blog page content and commercial details were not changed.
-- The README says this static site is **not deployed** and that a separate WordPress site has not been touched, despite the public domain currently serving content matching this codebase. The local changes have not been deployed, so the public blog remains empty until deployment. The repository and public sitemap do not provide a complete record of any historical, unlinked WordPress URLs or backlinks.
-- The verified service details in this codebase are limited: plans for 1–4 devices and 1-, 3-, 6-, and 12-month terms; prices are in EUR; WhatsApp support uses a UK number. The site gives general device compatibility guidance. It does not substantiate US-specific availability, a free trial, channel counts, 4K delivery, encoder hardware, licensing, or any of the named third-party brands/platforms in the keyword list.
-- Existing real internal destinations suitable for contextual links: `features.html`, `pricing.html`, `compatibility.html`, `faq.html`, `contact.html`, and `disclaimer.html`.
+The blog is written for English-speaking readers in many countries, not only the US. This plan replaces the earlier seven-article plan from October 2026.
 
-## Existing URL and migration record
+## Keyword data source
 
-| URL or pattern | Current evidence | Recommended treatment |
+- **Source:** a Semrush broad-match export, `iptv_broad-match_us_2026-12-26.csv`.
+- **US data only.** The export uses Semrush's **US database**. Volumes are monthly searches in the US, not worldwide figures. The export contains no data for any other country.
+- **Columns copied:** volume, keyword difficulty (KD), CPC and intent, exactly as exported.
+
+## Keyword mapping (10 articles)
+
+| # | Article | URL | Primary keyword (volume / KD / CPC / intent) | Secondary keywords | Release | Status |
+|---:|---|---|---|---|:---:|---|
+| 1 | IPTV Service Guide: What It Is and How to Choose One | `/blog/iptv-service-buying-checklist.html` | iptv service: 9,900 / 5 / 1.41 / Commercial | none | 1 | Published 2026-12-26 |
+| 2 | Best IPTV Services: How to Compare Providers | `/blog/best-iptv-services.html` | best iptv: 8,100 / 39 / 1.68 / Commercial | best iptv service: 4,400 / 35 / 0.00 / Commercial; iptv providers: 5,400 / 27 / 0.00 / Commercial | 1 | Published 2026-12-26 |
+| 3 | IPTV Subscription Guide: Plans, Devices and Terms | `/blog/iptv-subscription-guide.html` | iptv subscription: 8,100 / 12 / 0.00 / Informational, Commercial | subscribe iptv: 1,000 / 18 / 1.79 / Informational, Commercial | 1 | Published 2026-12-26 |
+| 4 | IPTV Free Trial: What to Check Before Subscribing | `/blog/iptv-free-trial-checklist.html` | free iptv trial: 480 / 5 / 0.00 / Informational, Commercial | none | 1 | Published 2026-12-26 |
+| 5 | IPTV Chrome Extensions and Browser Players Explained | `/blog/iptv-chrome-extension-guide.html` | iptv plug in for chrome: 1,900 / 30 / 0.00 / Informational, Transactional | none | 2 | Planned |
+| 6 | IPTV Reseller Guide: How It Works and What to Check | `/blog/iptv-reseller-guide.html` | iptv reseller: 880 / 6 / 0.00 / Informational, Commercial | none | 2 | Planned |
+| 7 | IPTV on Fire Stick: Setup and Compatibility Guide | `/blog/iptv-fire-stick-guide.html` | iptv fire stick: 390 / 33 / 0.00 / Commercial | none | 2 | Planned |
+| 8 | IPTV in the UK: How to Choose a Compatible Service | `/blog/iptv-uk-guide.html` | iptv uk: 880 / 15 / 0.00 / Informational, Commercial | none | 3 | Planned |
+| 9 | IPTV in Canada: A Complete Guide | `/blog/iptv-canada-guide.html` | iptv canada: 880 / 48 / 0.00 / Commercial | none | 3 | Planned |
+| 10 | Latino IPTV: A Guide to Spanish-Language Streaming | `/blog/latino-iptv-guide.html` | iptv latino: 590 / 24 / 0.00 / Commercial | none | 3 | Planned |
+
+CPC is in USD.
+
+### Keeping the articles from competing with each other
+
+- **Service (1) vs. Best (2):** the service guide covers what IPTV is and how to judge one provider. "Best" covers comparing several providers side by side.
+- **Service (1) vs. Subscription (3):** the subscription guide covers plans, devices, payment, renewal and cancellation. It does not repeat "how IPTV works".
+- **Subscription (3) vs. Free trial (4):** the subscription guide mentions trials in one paragraph and links to Article 4.
+- **Best (2) vs. UK/Canada (8, 9):** the country guides cover local rules and practicalities. They are not "best IPTV in [country]" rankings.
+- **Chrome (5) vs. Fire Stick (7):** each covers its own device. Each links to the other but does not repeat its steps.
+
+### Keywords not targeted
+
+| Keywords | Reason |
+|---|---|
+| smartifilix iptv, reddit iptv, iptv professional, g2g iptv, 4klive iptv, b1g iptv, eaglecast iptv | Searches for another brand or website. Don't target them with articles. |
+| great iptv (1,000 / 0 / 2.07 / Informational, Commercial) | May be a brand name: the results page shows sitelinks. Check the Google results before using it. |
+| best iptv usa (1,000), best iptv for usa (720), best us iptv (720), best usa iptv (720) | US-only searches. Keep them for a possible future "IPTV in the USA" article (an 11th article). |
+
+## Old URL mapping (Release 1)
+
+| Old URL | Treatment | Response |
 |---|---|---|
-| `/blog.html` | Existing empty index, linked in site navigation/footer and listed in the public sitemap | Keep as the blog index and refresh its content. Its canonical URL uses the live `www` host. |
-| `/blog/post-slug.html` | Example in an HTML comment only; no page or evidence of publication | Do not treat as an old URL or create a redirect for it. |
-| Other `/blog/` article URLs | None found in local/public sitemaps or reviewed history; the public `/blog/` path returns 404 | Before deployment, check server logs, Search Console, and backlink data for any older URLs. Redirect only a real legacy URL to a genuinely equivalent new article; otherwise retain an appropriate 404/410. Do not redirect all removed URLs to the homepage. |
+| `/blog/iptv-service-buying-checklist.html` | Reused for Article 1 (same search intent) | 200 |
+| `/blog/iptv-free-trial-checklist.html` | Reused for Article 4 (same search intent) | 200 |
+| `/blog/best-iptv-services-2026.html` | One-to-one 301 to `/blog/best-iptv-services.html`, set in `vercel.json` | 301 |
+| `/blog/iptv-player-apps-explained.html` | Retired, with no equivalent replacement | 404 |
+| `/blog/iptv-hdmi-encoder-guide.html` | Retired, with no equivalent replacement | 404 |
+| `/blog/4k-iptv-checklist.html` | Retired, with no equivalent replacement | 404 |
+| `/blog/indian-iptv-service-checklist.html` | Retired, with no equivalent replacement | 404 |
 
-This static project has no redirect configuration. Any 301s for the separate live site must be planned and implemented at its actual host/platform by its owner, not simulated in this repository.
+Retired URLs return 404 because their files no longer exist. Vercel then shows `404.html`.
 
-## Keyword intent record
+**Rules for redirects:**
 
-The supplied labels below are preserved exactly. The parenthetical definitions are the supplied interpretations: I = Informational, C = Commercial, T = Transactional, N = Navigational. "Flag" means the text or label is ambiguous, appears mismatched to the wording, or needs entity verification; no label has been silently changed.
+- Never redirect a retired URL to the homepage or the blog index.
+- Add a 301 only when a replacement covers the same topic under a different URL.
+- Vercel's `"permanent": true` sends a 308 code. Use `"statusCode": 301` when you want a 301.
 
-| # | Keyword | Supplied label | Initial classification / note |
-|---:|---|:---:|---|
-| 1 | troypoint | T | Named third-party brand/resource; transactional label may not match branded lookup intent. Verify before targeting. |
-| 2 | iptv smarters pro | I | Named player/app lookup; informational label retained. |
-| 3 | iptv service | C | Broad provider evaluation / purchase research. |
-| 4 | best iptv | T | "Best" comparison wording often indicates commercial research; supplied T retained and flagged. |
-| 5 | iptv encoder | C | Technical hardware/product research. |
-| 6 | hdmi encoder for iptv | C | Technical hardware/product research. |
-| 7 | iptv providers | C | Provider comparison / purchase research. |
-| 8 | iptv subscription | C | Subscription evaluation / purchase research. |
-| 9 | best iptv service | C | Provider comparison / purchase research. |
-| 10 | iptv free trial | I | Informational evaluation; does not establish that ZenoIPTV offers a trial. |
-| 11 | marinios iptv | C | Named service lookup; identity and current offer unverified. |
-| 12 | guru iptv | N | Named entity/platform lookup; verify identity and official destination. |
-| 13 | iptv reddit | T | Third-party community lookup; supplied T retained and flagged as potentially navigational/informational. |
-| 14 | iptv-org | N | Named project/platform lookup; verify identity and official destination. |
-| 15 | best iptv service 2026 | C | Time-sensitive comparison; requires current, transparent evidence and an update date. |
-| 16 | iptv service provider | C | Provider selection / purchase research. |
-| 17 | iptv usa | C | US-market provider research; do not imply ZenoIPTV has US-specific terms or availability. |
-| 18 | best iptv provider | C | Provider comparison / purchase research. |
-| 19 | iptv subscribe | C | Subscription conversion / order intent. |
-| 20 | pro video instruments iptv | N | Named company/product lookup; identity and current catalog unverified. |
-| 21 | veplayer iptv decoder | I | Named decoder/product lookup; identity and current specifications unverified. |
-| 22 | internet televizia | I | Ambiguous wording; could be a typo, transliteration, or non-English query. Validate before targeting. |
-| 23 | iptv 4k | I | 4K resolution / streaming compatibility information. |
-| 24 | indian iptv | C | Region/content-market provider research; requires India-specific, current authorization/context checks. |
-| 25 | smartiflix iptv | N | Named platform lookup; identity and official destination unverified. |
-| 26 | best iptv player | C | Player-app comparison; distinguish player software from a content provider. |
-| 27 | strong iptv | C | Ambiguous named service/product query; identity and intent unverified. |
-| 28 | iptv subscription service | C | Provider/subscription evaluation. |
-| 29 | best iptv in usa | C | US-market provider comparison; requires current verifiable evidence. |
-| 30 | g2g iptv | T | Named service lookup; supplied T retained, but identity and intent need verification. |
-| 31 | buy iptv subscription | C | Subscription conversion / order intent. |
+## Confirmed business facts
 
-## Proposed article clusters
+The owner confirmed these on 26 December 2026. They are the only ZenoIPTV claims the articles may make, apart from what the pricing, FAQ and terms pages already state.
 
-Publish the evergreen guides first. Treat the year-specific comparison as a dated guide, not a ranking without evidence. Hold named-entity pages until the identities, official sources, and the site's editorial basis for discussing them are verified. No article should imply affiliation with or endorsement by a third party.
+- A free trial is available. It lasts 24 hours. Do not add payment requirements, device limits or country conditions unless they are confirmed.
+- ZenoIPTV has a reseller programme.
+- The service is available in multiple countries worldwide. Do not imply it is available in every country.
+- Spanish/Latino channels are available.
+- Support recommends these player apps: **IBO Player Pro**, **TiviMate** and **Smarters Player Pro**. Use those exact names.
+- Do not describe IBO Player Pro as owned by ZenoIPTV unless ownership is verified.
+- Prices come only from `assets/js/config.js`, in euros. Do not hardcode prices in articles.
 
-| # | Proposed title and slug | Primary keyword | Secondary keywords | Intent | Audience and purpose | Recommended internal links |
-|---:|---|---|---|---|---|---|
-| 1 | **How to Evaluate an IPTV Service in the USA: A Buyer’s Checklist** — `/blog/iptv-service-buying-checklist.html` | iptv service | iptv providers; iptv subscription; iptv service provider; iptv usa; iptv subscribe; iptv subscription service; buy iptv subscription | C | US readers evaluating a provider before purchase. Focus on identity, authorization, privacy, subscription terms, and purchase risk; state that the site does not verify US availability. | `faq.html`, `compatibility.html`, `disclaimer.html`, and the 2026 comparison worksheet. |
-| 2 | **How to Compare the Best IPTV Services in 2026** — `/blog/best-iptv-services-2026.html` | best iptv service 2026 | best iptv service; best iptv (T, label retained); best iptv provider; best iptv in usa | C (with supplied T for "best iptv" flagged) | US readers comparing competing offers. Provide a repeatable evidence worksheet and distinguish verified details from unknowns; do not make unsupported rankings. | General buyer checklist, free-trial process, pricing and disclaimer, with clear EUR/non-US caveat on site pricing. |
-| 3 | **IPTV Free Trials: What to Check Before You Sign Up** — `/blog/iptv-free-trial-checklist.html` | iptv free trial | Related trial/subscription terms only where natural | I | Readers evaluating trial offers. Explain what terms to check and why a trial is not proof of licensing or quality; do not claim a ZenoIPTV trial exists. | `terms.html`, `privacy-policy.html`, `faq.html`, `contact.html` (for site-specific questions only). |
-| 4 | **IPTV Smarters Pro: What to Check Before Installing** — `/blog/iptv-player-apps-explained.html` | iptv smarters pro | best iptv player (general app-selection context) | I | Readers investigating an app name before installation. Explain listing/publisher/device checks and distinguish software from a content subscription; explicitly disclose that the current official listing and availability have not been independently verified. Hold VePlayer-specific claims for research. | `compatibility.html`, `disclaimer.html`. |
-| 5 | **IPTV Encoders and HDMI Encoders: A Practical Buying Guide** — `/blog/iptv-hdmi-encoder-guide.html` | iptv encoder | hdmi encoder for iptv; pro video instruments iptv (named navigation term held pending verification) | C / N | Technical buyers learning when encoding hardware is relevant, which inputs/outputs and formats to verify, and how to confirm product specifications with manufacturers. Do not imply that ordinary viewers need an encoder or that a named vendor sells a particular product. | `features.html` only if contextually relevant; otherwise no forced service CTA. |
-| 6 | **4K IPTV: Bandwidth, Device, and Content Checks** — `/blog/4k-iptv-checklist.html` | iptv 4k | None until verified query data supports more | I | Viewers diagnosing the playback chain and verifying a resolution claim. Focus on source, device, app, network, and stepwise testing rather than choosing a provider. No invented speed thresholds or ZenoIPTV 4K claims. | `compatibility.html` and the broad provider checklist for separate purchase questions. |
-| 7 | **Indian IPTV in the USA: How to Check Language and Content Availability** — `/blog/indian-iptv-service-checklist.html` | indian iptv | None until verified query data supports more | C | US viewers checking particular Indian programming, audio/subtitle options, live/on-demand details, US availability, and device controls. Does not imply ZenoIPTV offers Indian content. | `compatibility.html`, `pricing.html` (EUR caveat), and the broad service evaluation checklist. |
+## Open items before Release 2 and Release 3
 
-### Research-only keyword cluster (no thin pages)
+- **Reseller guide (6):** the terms of service (sections 3 and 5) currently forbid reselling. Update the terms to cover the reseller programme before publishing.
+- **Fire Stick guide (7):** check which current Fire TV models allow installing apps from outside the Amazon Appstore, and what the setting is called now.
+- **Chrome guide (5):** check the current Chrome Web Store options. Do not recommend specific extensions unless they are verified.
+- **UK guide (8):** check current TV Licence rules, UK copyright enforcement and blocking orders, the Consumer Contracts Regulations on digital-service cancellation, and Ofcom's broadband guidance.
+- **Canada guide (9):** check the Copyright Act and Federal Court site-blocking orders, the CRTC's role, consumer protection rules in each province (including Quebec), and internet providers' data cap practices.
+- **Latino guide (10):** the results page for "iptv latino" shows a Knowledge panel. Check whether people are searching for one brand before relying on this keyword.
+- **Other pages:** the FAQ, pricing and features pages do not mention the free trial yet. They are outside the scope of the blog work.
 
-Do not create a page per named query or insert these names as unsupported examples. First verify the exact entity, official website, current status, actual search result intent, and whether a useful independent treatment is possible:
+## How articles are built
 
-- Third-party resource/community lookups: **troypoint (T)**, **iptv reddit (T)**.
-- Named service/platform lookups: **marinios iptv (C)**, **guru iptv (N)**, **iptv-org (N)**, **smartiflix iptv (N)**, **g2g iptv (T)**, **strong iptv (C)**.
-- Named equipment/app lookups: **pro video instruments iptv (N)**, **veplayer iptv decoder (I)**.
-- Ambiguous query: **internet televizia (I)**.
-
-The intent labels above remain the user's initial labels. In particular, investigate whether the T labels for brand/community queries and the I label for "internet televizia" reflect actual US search intent before writing dedicated pages.
-
-## Implementation and migration decisions
-
-- Keep the existing `.html` URL convention, the shared design, and the existing navigation/footer. Use `https://www.zenoiptv.com` consistently for canonicals, Open Graph URLs, structured data, generated site URLs, robots sitemap reference, and sitemap locations because the public host redirects apex URLs to `www`.
-- Add no redirects in this repository: no retired article URLs have been identified and the project has no redirect layer. Before deploying over the separate WordPress site, obtain its full URL/backlink inventory and make a one-to-one redirect/404/410 map.
-- List only valid final-host URLs in the sitemap. Keep `/blog.html`; include each article only once. The non-blog pages' canonical host metadata has been normalized without changing their visible content.
-- Use visible breadcrumbs and `BreadcrumbList` plus `BlogPosting` JSON-LD that match each page. Do not use review/rating structured data or unsupported author credentials.
-- Keep time-sensitive and regional claims out until verified against authoritative, current sources. The site's existing EUR pricing, UK WhatsApp contact, and non-US-specific policy/content do not support US-market availability claims.
-
-## Review refinements
-
-The seven pages now have intentionally different page jobs: broad provider evaluation; a dated, evidence-based comparison worksheet; the before/during/after trial process; third-party app listing and provider separation; encoder system selection; 4K playback-chain diagnosis; and a US-oriented Indian-programming availability check. The named-app article discloses that current official listing details were not independently verified. Named entities that cannot be verified remain research-only, not standalone profiles.
-
-All seven article links remain in the index and sitemap. Titles, descriptions, H1s, canonical URLs, visible dates, structured data, and internal links were reviewed for consistency. No article ranking, trial availability, pricing, channel access, performance, licensing, or affiliation claim was added without support.
+- **URLs:** flat `blog/<slug>.html` files with `.html` URLs.
+- **Host:** canonical URLs, `og:url`, structured data and sitemap entries all use `https://www.zenoiptv.com`.
+- **Template:** reuse the shared header, footer and navigation, and the `page-hero`, `prose` and `notice` styles. Articles don't need new CSS.
+- **Structured data:** `BreadcrumbList` and `BlogPosting`, with ZenoIPTV as author and publisher. Visible FAQ sections have no `FAQPage` markup, because those rich results are limited to government and health sites. Do not use `HowTo`, `Review` or `AggregateRating` markup.
+- **Dates:** keep the visible date, `datePublished`/`dateModified`, the sitemap `lastmod` and the `blog.html` card date in sync.
+- **Legal topics:** present them as general information and point readers to local official sources. Do not cite US agencies as if their rules applied everywhere.
+- **Publishing:** when an article goes live, add it to `blog.html` and `sitemap.xml` in the same deploy.
